@@ -1,4 +1,4 @@
-## Hi there 👋
+• HI, I'm Gleb Shautsou • I am interested in Development and Operations, as well as Python • Currently working on finishing my education, so i could start working full time • Use shautsou.gleb@gmail.com to reach me
 
 <!--
 **Gleb1245/Gleb1245** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
